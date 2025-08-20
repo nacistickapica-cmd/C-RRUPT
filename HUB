@@ -48,3 +48,71 @@ Tab:AddButton({
       		loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Good%20Cop%20Bad%20Cop"))()
   	end    
 })
+
+Tab:AddButton({
+	Name = "MINIGUN",
+	Callback = function()
+      		loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Minigun"))()
+  	end    
+})
+
+local Tab = Window:MakeTab({
+	Name = "UNIVERSAL",
+	Icon = "rbxassetid://4483345998",
+	PremiumOnly = false
+})
+
+Tab:AddButton({
+	Name = "FLY GUI",
+	Callback = function()
+      		loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Fly-gui-v3-43427"))()
+  	end    
+})
+
+Tab:AddButton({
+	Name = "DANCEZZ",
+	Callback = function()
+      		loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Epik-R6-Dancezz-42246"))()
+  	end    
+})
+
+Tab:AddButton({
+	Name = "SPY GUI",
+	Callback = function()
+      		loadstring(game:HttpGet("https://pastebin.com/raw/uPGrjsd6"))()
+  	end    
+})
+
+Tab:AddButton({
+	Name = "CUSTOM KEYBOARD",
+	Callback = function()
+      		loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Custom-Keyboard-Gui-7916"))()
+  	end    
+})
+
+Tab:AddButton({
+	Name = "INVISIBLE GUI",
+	Callback = function()
+      		loadstring(game:HttpGet("https://pastebin.com/raw/vP6CrQJj"))()
+  	end    
+})
+
+Tab:AddButton({
+	Name = "YOUTUBE PLAYER",
+	Callback = function()
+      		loadstring(game:HttpGet('https://raw.githubusercontent.com/Dan41/Roblox-Scripts/refs/heads/main/Youtube%20Play/1%20YoutubePlay.lua', true))()
+  	end    
+})
+
+local Tab = Window:MakeTab({
+	Name = "SPECIFIC GAME SCRIPTS",
+	Icon = "rbxassetid://4483345998",
+	PremiumOnly = false
+})
+
+Tab:AddButton({
+	Name = "OP PIGGY",
+	Callback = function()
+      		loadstring(game:HttpGet("https://rawscripts.net/raw/Piggy-DELIRIUM-CHAPTER-Tiger-X-Piggy-OP-48646"))()
+  	end    
+})
